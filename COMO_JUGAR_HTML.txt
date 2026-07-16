@@ -1,0 +1,20 @@
+﻿Minas del Olvido - Version HTML (navegador)
+==========================================
+
+UBICACION:
+  C:\Users\wilia\Desktop\MinasDelOlvido\build\web
+
+COMO JUGAR:
+  1. Doble clic en JUGAR.bat
+  2. Abre Chrome/Edge/Firefox en: http://localhost:8080
+  3. Espera a que cargue el juego (wasm ~38 MB la primera vez)
+
+IMPORTANTE:
+  - NO abras index.html con doble clic (file:// no funciona bien con Godot Web).
+  - Usa siempre JUGAR.bat o un servidor local.
+
+NOTA:
+  Esta build web excluye el pack premium gigante (~13k texturas Terraria)
+  para poder exportar. El juego usa sprites propios (minero boliviano,
+  arboles, atlas, etc.). En el editor de escritorio sigues teniendo
+  todos los assets premium.

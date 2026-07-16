@@ -1,0 +1,22 @@
+# Godot 4+ local editor cache / imports
+.godot/
+
+# Build / export outputs
+build/
+*.rar
+*.zip
+*.7z
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
+*.swp
+*.swo
+
+# Mono / C# (if ever used)
+.mono/
+data_*/
+mono_crash.*.json
